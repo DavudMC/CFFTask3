@@ -1,0 +1,14 @@
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\bin\Debug\net8.0\ConsoleAppEnum.exe
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\bin\Debug\net8.0\ConsoleAppEnum.deps.json
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\bin\Debug\net8.0\ConsoleAppEnum.runtimeconfig.json
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\bin\Debug\net8.0\ConsoleAppEnum.dll
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\bin\Debug\net8.0\ConsoleAppEnum.pdb
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\obj\Debug\net8.0\ConsoleAppEnum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\obj\Debug\net8.0\ConsoleAppEnum.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\obj\Debug\net8.0\ConsoleAppEnum.AssemblyInfo.cs
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\obj\Debug\net8.0\ConsoleAppEnum.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\obj\Debug\net8.0\ConsoleAppEnum.dll
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\obj\Debug\net8.0\refint\ConsoleAppEnum.dll
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\obj\Debug\net8.0\ConsoleAppEnum.pdb
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\obj\Debug\net8.0\ConsoleAppEnum.genruntimeconfig.cache
+C:\Users\student\source\repos\ConsoleAppEnum\ConsoleAppEnum\obj\Debug\net8.0\ref\ConsoleAppEnum.dll
